@@ -1,31 +1,31 @@
 # bspwm-conf
 
-My personal BSPWM setup configuration.
+Personal dotfiles for my BSPWM setup on Artix Linux.
 
-![Desktop](./desktop.png)
+![Desktop screenshot](./desktop.png)
 
-## Components
+## Overview
 
-- **OS:** [Artix Linux](https://artixlinux.org/)
-- **WM:** [BSPWM](https://github.com/baskerville/bspwm)
-- **Hotkeys:** [sxhkd](https://github.com/baskerville/sxhkd)
-- **Bar:** [Polybar](https://github.com/polybar/polybar)
-- **Compositor:** [Picom](https://github.com/yshui/picom)
-- **Terminal:** [Alacritty](https://github.com/alacritty/alacritty)
-- **App Launcher:** [Rofi](https://github.com/davatorium/rofi)
-- **Shell:** [Fish](https://fishshell.com/)
+| Component      | App |
+|----------------|-----|
+| OS             | [Artix Linux](https://artixlinux.org/) |
+| Window Manager | [BSPWM](https://github.com/baskerville/bspwm) |
+| Hotkeys        | [sxhkd](https://github.com/baskerville/sxhkd) |
+| Bar            | [Polybar](https://github.com/polybar/polybar) |
+| Compositor     | [Picom](https://github.com/yshui/picom) |
+| Terminal       | [Alacritty](https://github.com/alacritty/alacritty) |
+| Launcher       | [Rofi](https://github.com/davatorium/rofi) |
+| Shell          | [Fish](https://fishshell.com/) |
 
-## Repository structure
+## Structure
 
 ```text
-.
-├── bspwm/      # bspwmrc and helper scripts (touchpad, gestures, polkit)
-├── sxhkd/      # keybindings
-├── polybar/    # bar config and launch script
-└── picom/      # compositor config
+bspwm/     - bspwmrc and helper scripts (touchpad, gestures, polkit agent)
+sxhkd/     - keyboard shortcuts
+polybar/   - bar config and launch script
+picom/     - compositor settings
 ```
 
-## Notes
+## Screenshot
 
-- Screenshot shows an empty workspace.
-- Configs are kept close to my local `~/.config` setup.
+The screenshot above was taken on an empty workspace.
