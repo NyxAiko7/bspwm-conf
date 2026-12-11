@@ -26,6 +26,16 @@ polybar/   - bar config and launch script
 picom/     - compositor settings
 ```
 
+## Installation
+
+```bash
+git clone https://github.com/NyxAiko7/bspwm-conf.git
+cd bspwm-conf
+./install.sh
+```
+
+The script copies configs into `~/.config` and creates a timestamped backup of existing `bspwm`, `sxhkd`, `polybar`, and `picom` directories before overwriting.
+
 ## Screenshot
 
 The screenshot above was taken on an empty workspace.
