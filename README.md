@@ -1,19 +1,31 @@
-# bspwm
+# bspwm-conf
 
-<h1 align="left">📘 About</h1> 
+My personal BSPWM setup configuration.
 
-<img src="./2026-07-13-22_36_32.png" alt="rice" align="right" width="500px" style="display: inline; margin-left: 20px;" />
+![Desktop](./desktop.png)
 
-* **OS:** [Artix Linux](https://artixlinux.org)
-* **WM:** [BSPWM](https://github.com)
-* **Bar:** [Polybar](https://github.com)
-* **Compositor:** [Picom](https://github.com)
-* **Terminal:** [Alacritty](https://github.com)
-* **App Launcher:** [Rofi](https://github.com)
-* **Shell:** [Fish](https://github.com)
+## Components
 
-<br clear="right" />
+- **OS:** [Artix Linux](https://artixlinux.org/)
+- **WM:** [BSPWM](https://github.com/baskerville/bspwm)
+- **Hotkeys:** [sxhkd](https://github.com/baskerville/sxhkd)
+- **Bar:** [Polybar](https://github.com/polybar/polybar)
+- **Compositor:** [Picom](https://github.com/yshui/picom)
+- **Terminal:** [Alacritty](https://github.com/alacritty/alacritty)
+- **App Launcher:** [Rofi](https://github.com/davatorium/rofi)
+- **Shell:** [Fish](https://fishshell.com/)
 
-<!-- IMAGES -->
-# Gallery
-![](./2026-07-13-22_36_32.png)
+## Repository structure
+
+```text
+.
+├── bspwm/      # bspwmrc and helper scripts (touchpad, gestures, polkit)
+├── sxhkd/      # keybindings
+├── polybar/    # bar config and launch script
+└── picom/      # compositor config
+```
+
+## Notes
+
+- Screenshot shows an empty workspace.
+- Configs are kept close to my local `~/.config` setup.
