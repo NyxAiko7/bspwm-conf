@@ -1,9 +1,11 @@
-#!/usr/bin/env bash
+#!/bin/sh
 
-# Завершаем работу уже запущенных баров
-killall -q polybar
+# Перезапуск polybar на всех подключённых мониторах.
+pkill -x polybar 2>/dev/null
+while pgrep -x polybar >/dev/null 2>&1; do
+    sleep 0.1
+done
 
-# Запускаем отдельные блоки
-polybar left 2>&1 | tee -a /tmp/polybar-left.log &
-polybar center 2>&1 | tee -a /tmp/polybar-center.log &
-polybar right 2>&1 | tee -a /tmp/polybar-right.log &
+for m in $(polybar --list-monitors | cut -d: -f1); do
+    MONITOR="$m" polybar -q --reload main >"/tmp/polybar-$m.log" 2>&1 &
+done

@@ -3,16 +3,48 @@
 #
 
 # terminal emulator
-super + t
+super + Return
 	alacritty
 
 # program launcher
 super + @space
-	rofi -show drun
+	"$HOME/.local/bin/rofi" -show drun -theme "$HOME/.config/rofi/chromeos-dark.rasi"
+
+# clipboard history
+super + v
+	"$HOME/.local/bin/clipboard.py" picker
+
+# restart polybar
+super + shift + r
+	"$HOME/.config/polybar/launch.sh"
 
 # make sxhkd reload its configuration files:
 super + Escape
 	pkill -USR1 -x sxhkd
+
+# volume
+XF86AudioRaiseVolume
+	pactl set-sink-volume @DEFAULT_SINK@ +5%
+
+XF86AudioLowerVolume
+	pactl set-sink-volume @DEFAULT_SINK@ -5%
+
+XF86AudioMute
+	pactl set-sink-mute @DEFAULT_SINK@ toggle
+
+# brightness
+XF86MonBrightnessUp
+	brightnessctl set +5%
+
+XF86MonBrightnessDown
+	brightnessctl set 5%-
+
+# touchpad on/off
+XF86TouchpadToggle
+	"$HOME/.config/bspwm/touchpad-toggle.sh"
+
+super + F9
+	"$HOME/.config/bspwm/touchpad-toggle.sh"
 
 #
 # bspwm hotkeys
@@ -119,37 +151,3 @@ super + alt + shift + {h,j,k,l}
 # move a floating window
 super + {Left,Down,Up,Right}
 	bspc node -v {-20 0,0 20,0 -20,20 0}
-
-
-#Print
-Print
-    maim ~/Pictures/$(date +%F-%T).png && maim | xclip -selection clipboard -t image/png
-
-
-# Увеличить яркость на 10%
-XF86MonBrightnessUp
-    brightnessctl set +10%
-
-# Уменьшить яркость на 10%
-XF86MonBrightnessDown
-    brightnessctl set 10%-
-
-# Увеличить звук на 5%
-XF86AudioRaiseVolume
-    pamixer -i 5
-
-# Уменьшить звук на 5%
-XF86AudioLowerVolume
-    pamixer -d 5
-
-# Включить/выключить звук (Mute)
-XF86AudioMute
-    pamixer -t
-
-#locksreen
-super + shift + x
-    export XSECURELOCK_SAVER=saver_mpv; \
-    export XSECURELOCK_LIST_VIDEOS_COMMAND="find /home/marisa/Videos -type f"; \
-    export XSECURELOCK_VIDEOS_FLAGS="--loop-file=inf --vo=xv --mute=yes --osd-level=1 --script-opts=osc-visibility=never --osd-status-msg='${time-pos / 0}' --osd-font='sans-serif' --osd-font-size=45 --osd-align-x=right --osd-align-y=top --osd-margin-x=50 --osd-margin-y=50"; \
-    export XSECURELOCK_BLANK_TIMEOUT=-1; \
-    xsecurelock
