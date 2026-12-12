@@ -1,0 +1,8 @@
+configuration {
+    show-icons: true;
+    icon-theme: "Papirus-Dark";
+    drun-display-format: "{name}";
+}
+
+/* Тема Drunken Goddess Reflux — см. reflux.rasi */
+@theme "reflux"

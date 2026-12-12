@@ -1,6 +1,6 @@
 #!/bin/sh
 # Агент аутентификации polkit для bspwm.
-# Запускает первый доступный агент, если в этой X-сессии его ещё нет.
+# Запускает polkit-gnome, если в этой X-сессии его ещё нет.
 
 running_here() {
     for pid in $(pgrep -f "$1" 2>/dev/null); do
@@ -12,14 +12,13 @@ running_here() {
     return 1
 }
 
-if running_here '[p]olkit-mate-authentication-agent-1' || \
-   running_here '[x]fce-polkit'; then
+if running_here '[p]olkit-gnome-authentication-agent-1'; then
     exit 0
 fi
 
 for agent in \
-    /usr/libexec/polkit-mate-authentication-agent-1 \
-    /usr/libexec/xfce-polkit
+    /usr/libexec/polkit-gnome-authentication-agent-1 \
+    /usr/bin/lxpolkit
 do
     if [ -x "$agent" ]; then
         setsid "$agent" >/tmp/polkit-agent.log 2>&1 &

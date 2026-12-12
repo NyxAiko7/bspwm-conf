@@ -1,0 +1,82 @@
+/**
+ * Drunken Goddess Reflux — rofi launcher
+ * Палитра с обоев 06-silenzuka-grin:
+ *   вино #1a0712 / #2c0d23, неоновый розовый #ff3d97,
+ *   лаванда #b9a2da, уголь #3c1431.
+ */
+* {
+    font: "JetBrains Mono 11";
+    background-color: transparent;
+    text-color: #efe3ef;
+}
+
+window {
+    width: 640px;
+    location: center;
+    anchor: center;
+    y-offset: -110px;
+    padding: 20px;
+    background-color: rgba(44, 13, 35, 92%);
+    border: 2px;
+    border-color: #ff3d97;
+    border-radius: 18px;
+}
+
+mainbox {
+    spacing: 14px;
+    children: [ inputbar, listview ];
+}
+
+inputbar {
+    padding: 12px 16px;
+    spacing: 12px;
+    background-color: #3a1530;
+    border: 1px;
+    border-color: #7a2451;
+    border-radius: 12px;
+}
+
+prompt {
+    text-color: #ff3d97;
+}
+
+entry {
+    text-color: #efe3ef;
+    placeholder: "Найти приложение…";
+    placeholder-color: #96738f;
+}
+
+listview {
+    lines: 8;
+    columns: 1;
+    spacing: 3px;
+    padding: 2px 0 0 0;
+    background-color: transparent;
+    scrollbar: false;
+}
+
+element {
+    padding: 9px 12px;
+    spacing: 12px;
+    border-radius: 10px;
+}
+
+/* обычная строка — приглушённая лаванда */
+element normal.normal {
+    text-color: #d9c7dd;
+}
+
+/* выбранная строка — розовая «таблетка», как активный стол в polybar */
+element selected.normal {
+    background-color: #ff3d97;
+    text-color: #1a0712;
+}
+
+element-icon {
+    size: 26px;
+    background-color: transparent;
+}
+
+element-text {
+    text-color: inherit;
+}

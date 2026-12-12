@@ -1,0 +1,56 @@
+/* ChromeOS Light — rofi app launcher */
+* {
+    font: "Roboto 11";
+    background-color: transparent;
+    text-color: #202124;
+}
+window {
+    width: 640px;
+    location: center;
+    anchor: center;
+    y-offset: -120px;
+    padding: 18px;
+    background-color: #ffffff;
+    border: 1px;
+    border-color: #dadce0;
+    border-radius: 16px;
+}
+mainbox {
+    spacing: 12px;
+    children: [ inputbar, listview ];
+}
+inputbar {
+    padding: 10px 14px;
+    spacing: 10px;
+    background-color: #f1f3f4;
+    border-radius: 10px;
+}
+prompt {
+    text-color: #5f6368;
+}
+entry {
+    text-color: #202124;
+}
+listview {
+    lines: 8;
+    columns: 1;
+    spacing: 2px;
+    padding: 4px 0px 0px 0px;
+    background-color: transparent;
+    scrollbar: false;
+}
+element {
+    padding: 8px 10px;
+    spacing: 12px;
+    border-radius: 8px;
+}
+element selected.normal {
+    background-color: #e8f0fe;
+    text-color: #1967d2;
+}
+element-icon {
+    size: 24px;
+}
+element-text {
+    text-color: inherit;
+}
