@@ -8,7 +8,7 @@ REPO_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
 CONFIG_DIR="${XDG_CONFIG_HOME:-$HOME/.config}"
 BACKUP_DIR="$CONFIG_DIR/bspwm-conf-backup-$(date +%Y%m%d-%H%M%S)"
 
-components=(bspwm sxhkd polybar picom)
+components=(bspwm sxhkd polybar picom rofi)
 
 echo "==> Repo:   $REPO_DIR"
 echo "==> Config: $CONFIG_DIR"

@@ -24,6 +24,7 @@ bspwm/     - bspwmrc and helper scripts (touchpad, gestures, polkit agent)
 sxhkd/     - keyboard shortcuts
 polybar/   - bar config and launch script
 picom/     - compositor settings
+rofi/      - launcher themes and config
 ```
 
 ## Installation
@@ -34,7 +35,7 @@ cd bspwm-conf
 ./install.sh
 ```
 
-The script copies configs into `~/.config` and creates a timestamped backup of existing `bspwm`, `sxhkd`, `polybar`, and `picom` directories before overwriting.
+The script copies configs into `~/.config` and creates a timestamped backup of existing `bspwm`, `sxhkd`, `polybar`, `picom`, and `rofi` directories before overwriting.
 
 ## Screenshot
 
