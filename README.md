@@ -1,6 +1,6 @@
 # bspwm-conf
 
-Personal dotfiles for my BSPWM setup on Artix Linux.
+Personal dotfiles for my BSPWM setup on Artix Linux
 
 ![Desktop screenshot](./desktop.png)
 
